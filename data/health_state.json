@@ -1,9 +1,9 @@
 {
   "status": "PAUSED",
-  "consecutive_failures": 14,
+  "consecutive_failures": 15,
   "last_success": "2026-11-24T20:04:08.498197+00:00",
-  "last_failure": "2026-11-28T22:59:44.874848+00:00",
-  "last_error": "Instagram token invalid/expired: 17841439019615204/content_publishing_limit: Error validating access token: Session has expired on Tuesday, 24-Nov-26 13:00:00 PST. The current time is Saturday, 28-Nov-26 14:59:44 PST.",
-  "paused_until": "2026-11-29T01:59:44.874873+00:00",
+  "last_failure": "2026-11-29T03:29:03.270276+00:00",
+  "last_error": "Instagram token invalid/expired: 17841439019615204/content_publishing_limit: Error validating access token: Session has expired on Tuesday, 24-Nov-26 13:00:00 PST. The current time is Saturday, 28-Nov-26 19:29:03 PST.",
+  "paused_until": "2026-11-29T06:29:03.270303+00:00",
   "last_alert": null
 }
