@@ -1,149 +1,5 @@
 [
   {
-    "id": "20261004194533_80971df7",
-    "title": "France to close up to 500 schools on Monday over student protests",
-    "url": "https://www.bbc.co.uk/news/articles/cwkg5n7lm3y5o?at_medium=RSS&at_campaign=rss",
-    "category": "News",
-    "fingerprint": "80971df7a587b2",
-    "sources": [
-      "BBC News",
-      "NDTV News"
-    ],
-    "score": 62.2,
-    "breaking": false,
-    "mode": "fallback",
-    "slot": null,
-    "caption_len": 455,
-    "published_at": "2026-10-04T19:45:33.249996+00:00",
-    "articles": [
-      {
-        "url": "https://www.bbc.co.uk/news/articles/cwkg5n7lm3y5o?at_medium=RSS&at_campaign=rss",
-        "title": "France to close up to 500 schools on Monday over student protests"
-      },
-      {
-        "url": "https://www.ndtv.com/world-news/nearly-500-schools-in-france-to-be-closed-monday-over-student-protests-12138364#publisher=newsstand",
-        "title": "Nearly 500 Schools In France To Be Closed Monday Over Student Protests"
-      }
-    ],
-    "media_id": "18636733570057841",
-    "permalink": "https://www.instagram.com/p/DeFau6Ck1Ev/",
-    "insights": {}
-  },
-  {
-    "id": "20261004194822_ca1c7c22",
-    "title": "Nykaa expects net revenue growth in late twenties in Q2",
-    "url": "https://economictimes.indiatimes.com/tech/technology/nykaa-expects-net-revenue-growth-in-late-twenties-in-q2/articleshow/134679826.cms",
-    "category": "Technology",
-    "fingerprint": "ca1c7c22b16d07",
-    "sources": [
-      "Economic Times Tech"
-    ],
-    "score": 57.7,
-    "breaking": false,
-    "mode": "ai",
-    "slot": null,
-    "caption_len": 924,
-    "published_at": "2026-10-04T19:48:22.701865+00:00",
-    "articles": [
-      {
-        "url": "https://economictimes.indiatimes.com/tech/technology/nykaa-expects-net-revenue-growth-in-late-twenties-in-q2/articleshow/134679826.cms",
-        "title": "Nykaa expects net revenue growth in late twenties in Q2"
-      }
-    ],
-    "media_id": "18071447048775330",
-    "permalink": "https://www.instagram.com/p/DeFbFt7E_Ao/",
-    "insights": {}
-  },
-  {
-    "id": "20261004195119_560ba7cc",
-    "title": "James Gunn Confirms He’s ‘Already’ Writing His Next Film Ahead of ‘Superman: Man of Tomorrow’",
-    "url": "https://variety.com/2026/film/news/james-gunn-next-project-superman-man-of-tomorrow-1236898696/",
-    "category": "Entertainment",
-    "fingerprint": "560ba7cc9bdc5b",
-    "sources": [
-      "Variety"
-    ],
-    "score": 62.7,
-    "breaking": false,
-    "mode": "ai",
-    "slot": null,
-    "caption_len": 792,
-    "published_at": "2026-10-04T19:51:19.046820+00:00",
-    "articles": [
-      {
-        "url": "https://variety.com/2026/film/news/james-gunn-next-project-superman-man-of-tomorrow-1236898696/",
-        "title": "James Gunn Confirms He’s ‘Already’ Writing His Next Film Ahead of ‘Superman: Man of Tomorrow’"
-      }
-    ],
-    "media_id": "18246001873310804",
-    "permalink": "https://www.instagram.com/p/DeFbZwWE08O/",
-    "insights": {}
-  },
-  {
-    "id": "20261004195246_0882b6ab",
-    "title": "Wu wins first title since Crucible as Chinese snooker hits new high",
-    "url": "https://www.bbc.co.uk/sport/snooker/articles/cq4g1l0gxl44o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "fingerprint": "0882b6abe56b1c",
-    "sources": [
-      "BBC Sport"
-    ],
-    "score": 58.8,
-    "breaking": false,
-    "mode": "ai",
-    "slot": null,
-    "caption_len": 678,
-    "published_at": "2026-10-04T19:52:46.874915+00:00",
-    "articles": [
-      {
-        "url": "https://www.bbc.co.uk/sport/snooker/articles/cq4g1l0gxl44o?at_medium=RSS&at_campaign=rss",
-        "title": "Wu wins first title since Crucible as Chinese snooker hits new high"
-      }
-    ],
-    "media_id": "18095911202541375",
-    "permalink": "https://www.instagram.com/p/DeFbmYmEyQU/",
-    "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0
-    }
-  },
-  {
-    "id": "20261004195534_63ec4877",
-    "title": "Wales' Elfyn Evans wins his first World Rally Championship",
-    "url": "https://www.bbc.co.uk/sport/motorsport/articles/cmd6dq5gyw7xo?at_medium=RSS&at_campaign=rss",
-    "category": "News",
-    "fingerprint": "63ec4877dc0561",
-    "sources": [
-      "BBC News"
-    ],
-    "score": 59.3,
-    "breaking": false,
-    "mode": "ai",
-    "slot": null,
-    "caption_len": 736,
-    "published_at": "2026-10-04T19:55:34.932914+00:00",
-    "articles": [
-      {
-        "url": "https://www.bbc.co.uk/sport/motorsport/articles/cmd6dq5gyw7xo?at_medium=RSS&at_campaign=rss",
-        "title": "Wales' Elfyn Evans wins his first World Rally Championship"
-      }
-    ],
-    "media_id": "18412775164083757",
-    "permalink": "https://www.instagram.com/p/DeFb7Jek0jJ/",
-    "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0
-    }
-  },
-  {
     "id": "20261004234204_f8c95d97",
     "title": "Prick’s theatrical industrial punk is perfect for spooky season",
     "url": "https://www.theverge.com/entertainment/1004595/prick-industrial-glam-punk-album-review",
@@ -1535,5 +1391,42 @@
     "facebook": null,
     "media_id": "17990711093880862",
     "permalink": "https://www.instagram.com/reel/DgIxQozDyll/"
+  },
+  {
+    "id": "20261203223034_599f5f4b",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "fingerprint": "599f5f4b4821f7",
+    "sources": [
+      "BBC News",
+      "Times of India"
+    ],
+    "score": 77.3,
+    "breaking": false,
+    "mode": "fallback",
+    "slot": null,
+    "caption_len": 616,
+    "published_at": "2026-12-03T22:30:34.334593+00:00",
+    "format": "reel",
+    "reel": "voice=True footage=commons +photos look=Neerja/orange/left/punchy",
+    "media_use": "file_photo",
+    "decision": "operator forced a Reel",
+    "articles": [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+      },
+      {
+        "url": "https://timesofindia.indiatimes.com/world/us/i-made-serious-mistakes-ceo-jensen-huang-admits-computers-with-nvidias-ai-chips-being-smuggled-into-china/articleshow/136426018.cms",
+        "title": "'Computers with Nvidia's AI chips smuggled into China': Huang admits to US Senate"
+      }
+    ],
+    "media_types": [
+      "video/mp4"
+    ],
+    "facebook": null,
+    "media_id": "18344751193257097",
+    "permalink": "https://www.instagram.com/reel/DggNdcmBJN0/"
   }
 ]
