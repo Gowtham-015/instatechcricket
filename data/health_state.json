@@ -1,9 +1,9 @@
 {
   "status": "PAUSED",
-  "consecutive_failures": 22,
+  "consecutive_failures": 23,
   "last_success": "2026-11-24T20:04:08.498197+00:00",
-  "last_failure": "2026-12-02T14:11:20.040023+00:00",
+  "last_failure": "2026-12-03T16:43:06.919324+00:00",
   "last_error": "Instagram token invalid/expired: 17841439019615204/content_publishing_limit: Error validating access token: The session is invalid because the user logged out.",
-  "paused_until": "2026-12-02T17:11:20.040087+00:00",
+  "paused_until": "2026-12-03T19:43:06.919353+00:00",
   "last_alert": null
 }
