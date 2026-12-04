@@ -1,5 +1,23 @@
 [
   {
+    "name": "Neerja/accent/box/vivid",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "highlight": "accent",
+    "caption_pos": "mid",
+    "caption_size": 104,
+    "caption_words": 3,
+    "caption_upper": true,
+    "hook_layout": "box",
+    "hook_pos": "top",
+    "hook_anim": "fade",
+    "grade": "vivid",
+    "outro": 3,
+    "pan_flip": false,
+    "opener": 0
+  },
+  {
     "name": "Neerja/orange/left/punchy",
     "voice": "en-IN-NeerjaNeural",
     "rate": "+6%",
@@ -124,23 +142,5 @@
     "outro": 2,
     "pan_flip": true,
     "opener": 1
-  },
-  {
-    "name": "Neerja/lime/box/vivid",
-    "voice": "en-IN-NeerjaNeural",
-    "rate": "+10%",
-    "pitch": "+0Hz",
-    "highlight": "lime",
-    "caption_pos": "low",
-    "caption_size": 112,
-    "caption_words": 3,
-    "caption_upper": true,
-    "hook_layout": "box",
-    "hook_pos": "top",
-    "hook_anim": "fade",
-    "grade": "vivid",
-    "outro": 0,
-    "pan_flip": false,
-    "opener": 0
   }
 ]
